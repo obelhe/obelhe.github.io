@@ -53,3 +53,33 @@ article figcaption { text-align: center; }
 .capstone { background-color: #f9f9f9; }
 .capstone .container { background-color: white; }
 .capstone article { margin: 20px auto; }
+
+/* Tablets and phones */
+@media (max-width: 991px) {
+  .about-page .jumbotron img { width: 100%; height: auto; }
+}
+
+/* Phones */
+@media (max-width: 767px) {
+  .container { padding-left: 15px; padding-right: 15px; }
+
+  header .row { display: block; }
+  header h1 { text-align: center; }
+  header nav { flex-wrap: wrap; justify-content: center; margin-top: 10px; }
+  header a { padding: 8px 12px; }
+
+  footer .row { justify-content: space-between; }
+  footer p, footer ul { margin: 0; }
+
+  section.jumbotron { height: 70vh; min-height: 360px; background-position: center; }
+  .home-page .jumbotron h2 { margin-top: 0; font-size: 34px; }
+
+  article h1 { font-size: 28px; }
+  article h2 { font-size: 24px; }
+  article h3 { font-size: 21px; }
+  article img { max-width: 100%; }
+  article iframe { width: 100%; height: auto; aspect-ratio: 16 / 9; }
+  article figure img { width: 100% !important; }
+  article figcaption { margin: 5px 0 20px; text-align: center !important; text-indent: 0 !important; }
+  article br + br { display: none; }
+}
