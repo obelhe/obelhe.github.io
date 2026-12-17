@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>{{.Title}}</title>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css" integrity="sha384-1q8mTJOASx8j1Au+a5WDVnPi2lkFfwwEAa8hDDdjZlpLegxhjVME1fgjWPGmkzs7" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,700">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="https://i.imgur.com/rSALuQ5.png">
+</head>
+<body class="{{.Layout}}-page {{.Slug}}">
+<header class="container">
+  <div class="row">
+    <h1 class="col-sm-4">Oussama Belhenniche</h1>
+    <nav class="col-sm-8 text-right">
+      <a href="/">HOME</a>
+      <a href="/about/">ABOUT</a>
+      <a href="/projects/">PROJECTS</a>
+      <a href="/blog/">BLOG</a>
+    </nav>
+  </div>
+</header>
+{{block "main" .}}{{end}}
+<footer class="container">
+  <div class="row">
+    <p class="col-sm-4">&copy; Oussama Belhenniche</p>
+    <ul class="col-sm-8">
+      <li class="col-sm-1"><a href="https://www.linkedin.com/in/oussama-belhenniche-0aa569ab"><img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Linkedin_circle.svg" alt="LinkedIn"></a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

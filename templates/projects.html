@@ -1,0 +1,20 @@
+{{define "main"}}
+<div class="container">
+  <div class="jumbotron">
+    <div class="row">
+      {{range .Projects}}
+      <div class="col-md-4">
+        <div class="thumbnail">
+          <a href="{{.URL}}">
+            {{with .Thumbnail}}<img src="{{.}}" alt="" style="width:100%">{{end}}
+            <div class="caption">
+              <p>{{.Caption}}</p>
+            </div>
+          </a>
+        </div>
+      </div>
+      {{end}}
+    </div>
+  </div>
+</div>
+{{end}}

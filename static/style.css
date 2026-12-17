@@ -1,0 +1,55 @@
+/* Loaded after Bootstrap 3. */
+
+body {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 300;
+}
+
+/* Header and footer */
+header { padding: 20px 0; }
+header .row, footer .row { display: flex; align-items: center; }
+header h1 { margin: 0; font-size: 30px; font-weight: 200; color: #002b80; }
+header nav { display: flex; justify-content: flex-end; }
+header a { margin: 0; padding: 0 20px; }
+
+footer { padding: 20px 0; font-size: 12px; }
+footer p { font-size: 10px; }
+footer .col-sm-8 { display: flex; justify-content: flex-end; }
+footer ul { list-style: none; }
+footer li img { width: 32px; height: 32px; opacity: 0.6; }
+
+/* Home and "Coming Soon" pages: banner with a background image */
+section.jumbotron {
+  display: flex;
+  align-items: center;
+  height: 650px;
+  color: #fff;
+  text-shadow: 0.25px 0.25px 0.25px #000;
+  background-size: cover;
+}
+.home-page .jumbotron { background-image: url("https://i.imgur.com/znt2l8n.jpg"); }
+.soon-page .jumbotron { background-image: url("https://i.imgur.com/GxEQymC.jpg"); }
+.home-page .jumbotron h2 { margin: 150px 0 0; font-size: 60px; font-weight: 800; color: white; }
+
+/* About page */
+.about-page .jumbotron p { font-size: 15px; text-align: center; }
+.about-page .jumbotron img { width: 410px; height: 700px; }
+.about-page footer { padding: 0 15px; font-size: inherit; }
+
+/* Projects page: start a new row after every third project */
+@media (min-width: 992px) {
+  .projects-page .col-md-4:nth-child(3n+1) { clear: left; }
+}
+
+/* Project pages: headings have a line under them */
+article h1, article h2, article h3, article h4 {
+  margin: 40px 0 20px;
+  padding-bottom: 19px;
+  border-bottom: 1px solid #eee;
+}
+article img { display: block; margin: 0 auto; }
+article figcaption { text-align: center; }
+
+.capstone { background-color: #f9f9f9; }
+.capstone .container { background-color: white; }
+.capstone article { margin: 20px auto; }
