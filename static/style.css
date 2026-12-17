@@ -33,7 +33,7 @@ section.jumbotron {
 
 /* About page */
 .about-page .jumbotron p { font-size: 15px; text-align: center; }
-.about-page .jumbotron img { width: 410px; height: 700px; }
+.about-page .jumbotron img { width: 410px; max-width: 100%; height: auto; }
 .about-page footer { padding: 0 15px; font-size: inherit; }
 
 /* Projects page: start a new row after every third project */
@@ -54,11 +54,6 @@ article figcaption { text-align: center; }
 .capstone .container { background-color: white; }
 .capstone article { margin: 20px auto; }
 
-/* Tablets and phones */
-@media (max-width: 991px) {
-  .about-page .jumbotron img { width: 100%; height: auto; }
-}
-
 /* Phones */
 @media (max-width: 767px) {
   .container { padding-left: 15px; padding-right: 15px; }
@@ -73,6 +68,8 @@ article figcaption { text-align: center; }
 
   section.jumbotron { height: 70vh; min-height: 360px; background-position: center; }
   .home-page .jumbotron h2 { margin-top: 0; font-size: 34px; }
+
+  .about-page .jumbotron img { display: block; margin: 0 auto; }
 
   article h1 { font-size: 28px; }
   article h2 { font-size: 24px; }
